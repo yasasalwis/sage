@@ -1,0 +1,15 @@
+[package]
+name = "sage-play"
+version = "0.1.0"
+edition = "2021"
+description = "Reference player / inspector for .sage files"
+
+[[bin]]
+name = "sage-play"
+path = "src/main.rs"
+
+[dependencies]
+sage-core = { path = "../sage-core" }
+hound = "3"
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"

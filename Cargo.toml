@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "sage-core",
+    "sage-encode",
+    "sage-play",
+]
+resolver = "2"
